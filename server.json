@@ -7,7 +7,8 @@
   "websiteUrl": "https://gridrocket.dev/relay",
   "repository": {
     "url": "https://github.com/PeacekeeperMCP/gridrocket-relay-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1502036754"
   },
   "icons": [
     {
