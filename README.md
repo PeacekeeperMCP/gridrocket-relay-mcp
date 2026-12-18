@@ -8,16 +8,64 @@
 
 Official remote MCP server for GridRocket Relay. Connect AI coding assistants to paired local Windows Delphi or Free Pascal compilers over a remote relay. List paired relays, inspect compiler versions, upload project source archives, trigger builds, inspect diagnostics, and retrieve build artifacts.
 
-> **Declarative Wrapper Repository:** This public repository contains the official client manifests, plugin definitions, skills, icon assets, and documentation for the hosted **GridRocket Relay** remote MCP service (`io.github.PeacekeeperMCP/gridrocket-relay`) operated by **Peacekeeper Enterprises, LLC** ([peacekeeper.com](https://www.peacekeeper.com/) / GitHub org [`fmxexpress`](https://github.com/fmxexpress)). No API keys, OAuth secrets, or credentials are stored in this repository.
+> **Declarative Wrapper Repository:** This public repository contains the official client manifests, plugin definitions, skills, icon assets, and documentation for the hosted **GridRocket Relay** remote MCP service (`io.github.PeacekeeperMCP/gridrocket-relay`) operated by **Peacekeeper Enterprises, LLC** ([peacekeeper.com](https://www.peacekeeper.com/) / GitHub [`fmxexpress`](https://github.com/fmxexpress)). No API keys, OAuth secrets, or credentials are stored in this repository.
 
 - **Remote MCP Endpoint:** `https://gridrocket.dev/mcp/relay` (Streamable HTTP + OAuth 2.1)
 - **Website:** https://gridrocket.dev/relay
 - **Connection & Setup Docs:** https://gridrocket.dev/relay
 - **Official MCP Registry ID:** `io.github.PeacekeeperMCP/gridrocket-relay`
+- **Account & Pricing:** Listing relays and inspecting compiler info requires a GridRocket Relay subscription ($9.99/mo standalone or included with any paid GridRocket server) plus a paired local GridRocketRelay connector (https://gridrocket.dev/docs/relay-connector).
 
 ---
 
 ## Installation
+
+### VS Code (`.vscode/mcp.json`)
+```json
+{
+  "servers": {
+    "gridrocket-relay": {
+      "type": "http",
+      "url": "https://gridrocket.dev/mcp/relay"
+    }
+  }
+}
+```
+
+### Cursor / GitHub Copilot CLI / Generic MCP Client (`.mcp.json` / `~/.copilot/mcp-config.json`)
+```json
+{
+  "mcpServers": {
+    "gridrocket-relay": {
+      "type": "http",
+      "url": "https://gridrocket.dev/mcp/relay"
+    }
+  }
+}
+```
+
+### Google Antigravity (`agy` CLI / IDE)
+Add as a remote Streamable HTTP MCP server:
+```bash
+agy mcp add --type http gridrocket-relay https://gridrocket.dev/mcp/relay
+
+# Optional static Bearer token instead of OAuth 2.1:
+agy mcp add --type http -H "Authorization: Bearer <your-relay-tool-token>" gridrocket-relay https://gridrocket.dev/mcp/relay
+```
+Then run `/mcp` inside `agy` and select **Authenticate** to complete OAuth 2.1, or install this repository directly as a plugin:
+```bash
+agy plugin install https://github.com/PeacekeeperMCP/gridrocket-relay-mcp
+```
+Global/workspace config (`~/.gemini/config/mcp_config.json` or `.agents/mcp_config.json`, also shipped in [`mcp_config.json`](./mcp_config.json)):
+```json
+{
+  "mcpServers": {
+    "gridrocket-relay": {
+      "serverUrl": "https://gridrocket.dev/mcp/relay"
+    }
+  }
+}
+```
 
 ### Claude Code
 ```bash
@@ -46,20 +94,34 @@ Or install the plugin directly from [`awesome-codex-plugins`](https://github.com
 gemini extensions install https://github.com/PeacekeeperMCP/gridrocket-relay-mcp
 ```
 
+### Kimi Code CLI (`kimi`)
+```bash
+kimi mcp add --transport http --auth oauth gridrocket-relay https://gridrocket.dev/mcp/relay
+kimi mcp auth gridrocket-relay
+
+# Optional static Bearer token instead of OAuth 2.1:
+kimi mcp add --transport http --header "Authorization: Bearer <your-relay-tool-token>" gridrocket-relay https://gridrocket.dev/mcp/relay
+```
+Or install directly as a Kimi plugin inside the TUI (configured via [`.kimi-plugin/plugin.json`](./.kimi-plugin/plugin.json)):
+```text
+/plugins install https://github.com/PeacekeeperMCP/gridrocket-relay-mcp
+/reload
+```
+
+### DeepSeek Harness (`dsh`)
+This repository includes [`.dsh/mcp.json`](./.dsh/mcp.json) in workspace MCP format, or you can configure the remote Streamable HTTP endpoint in **Settings -> MCP** (`Authenticate` for OAuth 2.1 DCR + PKCE) or in `cordis.patch.yml`:
+```yaml
+- insert:
+    - id: mcp-gridrocket-relay
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: gridrocket-relay
+        transport: streamable-http
+        url: https://gridrocket.dev/mcp/relay
+```
+
 ### Kiro IDE / CLI
 Import this repository URL directly in Kiro (**Powers -> Add Custom Power -> Import from GitHub**) or install via the Kiro Powers Registry once listed.
-
-### Cursor / VS Code / Generic MCP Client (`mcp.json` / `.mcp.json`)
-```json
-{
-  "mcpServers": {
-    "gridrocket-relay": {
-      "type": "http",
-      "url": "https://gridrocket.dev/mcp/relay"
-    }
-  }
-}
-```
 
 ### Windsurf / Devin Desktop (`mcp_config.json`)
 ```json
