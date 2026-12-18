@@ -1,0 +1,15 @@
+{
+  "name": "gridrocket-relay",
+  "version": "1.0.0",
+  "description": "Connect AI coding assistants to local Delphi or Free Pascal compilers via a remote relay.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "gridrocket-relay": {
+      "type": "http",
+      "url": "https://gridrocket.dev/mcp/relay",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

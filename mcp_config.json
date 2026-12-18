@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "gridrocket-relay": {
+      "serverUrl": "https://gridrocket.dev/mcp/relay"
+    }
+  }
+}

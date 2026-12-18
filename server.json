@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PeacekeeperMCP/gridrocket-relay",
+  "title": "GridRocket Relay",
+  "description": "Connect AI coding assistants to local Delphi or Free Pascal compilers via a remote relay.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gridrocket.dev/relay",
+  "repository": {
+    "url": "https://github.com/PeacekeeperMCP/gridrocket-relay-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-relay-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-relay-mcp/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gridrocket.dev/mcp/relay"
+    }
+  ]
+}

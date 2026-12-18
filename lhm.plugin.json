@@ -1,0 +1,68 @@
+{
+  "identifier": "gridrocket-relay",
+  "name": "GridRocket Relay",
+  "version": "1.0.0",
+  "description": "Official remote MCP server for GridRocket Relay. Connect AI coding assistants to paired local Windows Delphi or Free Pascal compilers over a remote relay. List paired relays, inspect compiler versions, upload project source archives, trigger builds, inspect diagnostics, and retrieve build artifacts.",
+  "author": "PeacekeeperMCP",
+  "authorUrl": "https://github.com/PeacekeeperMCP",
+  "homepage": "https://gridrocket.dev/relay",
+  "icon": "https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-relay-mcp/main/assets/icon.png",
+  "category": "developer",
+  "tags": [
+    "gridrocket-relay",
+    "delphi",
+    "pascal",
+    "remote-mcp"
+  ],
+  "cloudEndpoint": "https://gridrocket.dev/mcp/relay",
+  "tools": [
+    {
+      "name": "list_relays",
+      "description": "List paired Windows Delphi / Free Pascal relay hosts connected to your account.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "compiler_info",
+      "description": "Inspect online compiler versions, target platforms, and relay connector status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "get_job",
+      "description": "Retrieve compile job status, diagnostics, and compiled build artifact links.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "create_upload",
+      "description": "Create an upload target for a project source archive.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "compile",
+      "description": "Trigger a Delphi or Free Pascal build on a paired local relay connector.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "cancel_job",
+      "description": "Cancel an in-progress remote compilation job.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "gridrocket-relay-marketplace",
+  "description": "Official GridRocket Relay Claude Code plugin.",
+  "owner": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "email": "mcp@peacekeeper.com",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "plugins": [
+    {
+      "name": "gridrocket-relay",
+      "source": "./",
+      "description": "Connect AI coding assistants to local Delphi or Free Pascal compilers via a remote relay.",
+      "category": "development",
+      "tags": [
+        "delphi",
+        "free-pascal",
+        "compiler",
+        "remote-mcp"
+      ]
+    }
+  ]
+}
