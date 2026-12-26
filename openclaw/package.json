@@ -1,0 +1,55 @@
+{
+  "name": "@peacekeepermcp/gridrocket-relay",
+  "version": "1.0.1",
+  "description": "Official remote MCP server plugin for GridRocket Relay. Inspect paired Windows Delphi and Free Pascal compiler relays, upload source archives, run builds, and retrieve artifacts.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "email": "mcp@peacekeeper.com",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "homepage": "https://gridrocket.dev/relay",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeacekeeperMCP/gridrocket-relay-mcp.git",
+    "directory": "openclaw"
+  },
+  "bugs": {
+    "url": "https://github.com/PeacekeeperMCP/gridrocket-relay-mcp/issues"
+  },
+  "keywords": [
+    "gridrocket-relay",
+    "mcp",
+    "oauth",
+    "delphi",
+    "free-pascal",
+    "remote-compiler"
+  ],
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "hostTargets": [
+      "openclaw"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.1",
+      "minGatewayVersion": "2026.12.1"
+    },
+    "build": {
+      "openclawVersion": "2026.12.1"
+    },
+    "install": {
+      "clawhubSpec": "@peacekeepermcp/gridrocket-relay",
+      "minHostVersion": ">=2026.12.1"
+    }
+  }
+}

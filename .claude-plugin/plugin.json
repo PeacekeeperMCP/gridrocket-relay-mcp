@@ -27,5 +27,6 @@
       "gridrocket.dev"
     ]
   },
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
 }
