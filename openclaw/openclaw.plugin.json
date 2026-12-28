@@ -2,7 +2,7 @@
   "id": "gridrocket-relay",
   "name": "GridRocket Relay",
   "description": "Connect to paired local Windows Delphi or Free Pascal compilers over GridRocket Relay to check versions, upload archives, build, and fetch artifacts.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "categories": [
     "developer-tools"
   ],
@@ -10,8 +10,11 @@
   "privacyPolicyUrl": "https://gridrocket.dev/privacy",
   "termsOfServiceUrl": "https://gridrocket.dev/terms",
   "recommendedPrompts": [
-    "List my paired GridRocket relays and their online status.",
+    "List my paired relays and their online status.",
     "Check Delphi and Free Pascal compiler info on my paired relay."
+  ],
+  "skills": [
+    "./skills"
   ],
   "activation": {
     "onStartup": false

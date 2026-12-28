@@ -1,5 +1,5 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "gridrocket-relay-marketplace",
   "description": "Official GridRocket Relay Claude Code plugin.",
   "owner": {
@@ -14,10 +14,10 @@
       "description": "Connect AI coding assistants to local Delphi or Free Pascal compilers via a remote relay.",
       "category": "development",
       "tags": [
+        "gridrocket-relay",
         "delphi",
         "free-pascal",
-        "compiler",
-        "remote-mcp"
+        "remote-compiler"
       ]
     }
   ]

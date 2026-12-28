@@ -1,6 +1,6 @@
 {
   "name": "@peacekeepermcp/gridrocket-relay-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Official remote MCP server for GridRocket Relay (Streamable HTTP + OAuth 2.1 or Bearer token). Connect AI coding assistants to paired local Windows Delphi and Free Pascal compilers.",
   "license": "MIT",
   "author": {
